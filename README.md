@@ -14,6 +14,8 @@ Live imaging is performed by enriching the surrounding medium with fluorescent s
 
 ## ⚙️ **Changelog**
 
+Latest version can be downloaded [here](./Releases)
+
 ### v1.1 (Nov 2026)
 * Added Benchamark mode for comparison with 2D analysis
 * Added script to generate test image for Cellpose optimisation
