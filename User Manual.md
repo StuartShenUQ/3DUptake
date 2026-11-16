@@ -42,6 +42,7 @@ https://www.protocols.io/view/3duptake-kqdg3mj9el25/v1
 ## Installation
 
 ### Install python environment
+Install one of the following:
 * [Miniforge](https://github.com/conda-forge/miniforge)
 * [Anaconda](https://www.anaconda.com/download)
 * [Python venv](https://docs.python-guide.org/dev/virtualenvs/#lower-level-virtualenv)
