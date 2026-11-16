@@ -92,7 +92,7 @@ pip3 install torch torchvision
 
 ### Install the [3DUptake macro](https://github.com/StuartShenUQ/3DUptake/tree/main/Releases)
 
-1. Download the [3DUptake archive](./Releases/3DUptake.zip)
+1. Download the [3DUptake archive](./Releases/3DUptake_Latest.zip)
 2. Extract the ZIP archive
 3. Copy the folder to *Fiji installation folder*/scripts/Plugins
 4. Restart Fiji
