@@ -81,7 +81,7 @@ pip install cellpose
 
 4.	Install cellpose GUI (graphical user interface):
 ```bash
-python -m pip install 'cellpose[gui]'
+python -m pip install "cellpose[gui]"
 ```
 
 -	Apple silicon may need to install pytorch to enable GPU support, more info [here](https://pytorch.org/get-started/locally/).
