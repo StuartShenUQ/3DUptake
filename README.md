@@ -72,7 +72,7 @@ Fiji can be installed following this [link](https://fiji.sc/).
 ### Cellpose
 > For the latest version and installation, refer to the offical Cellpose [repository](https://github.com/MouseLand/cellpose/).
 
-Python environemnt is required for Cellpose segmentation. Virtual environment can be installed using [miniforge](https://github.com/conda-forge/miniforge), [Anaconda](https://www.anaconda.com/download), or python [venv](https://docs.python.org/3/library/venv.html).
+Python environment is required for Cellpose segmentation. Virtual environment can be installed using [miniforge](https://github.com/conda-forge/miniforge), [Anaconda](https://www.anaconda.com/download), or python [venv](https://docs.python.org/3/library/venv.html).
 
 #### Installation
 > example using conda environment
@@ -168,5 +168,5 @@ Pachitariu, M., Rariden, M., & Stringer, C. (2025). Cellpose-SAM: superhuman gen
 ## Acknowledgement
 The authors acknowledge the IMB Advanced Microscopy Platform for access to specialised optical imaging instrumentation, associated computational analysis resources, and expert staff support.
 
-## Licnese
+## License
 BSD 3-Clause License
